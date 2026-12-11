@@ -46,14 +46,14 @@ export default function Services() {
         : isJapanese
             ? 'text-lg md:text-xl leading-[1.9] font-bold text-neutral-950'
             : isArabic
-                ? 'text-xl md:text-2xl leading-[1.95] text-neutral-700'
-                : 'text-lg md:text-xl leading-relaxed text-neutral-700';
+                ? 'text-xl md:text-2xl leading-[1.95] '
+                : 'text-lg md:text-xl leading-relaxed ';
 
     const cardDescClass = isJapanese
-        ? 'text-sm md:text-base leading-[1.85] font-bold text-neutral-900'
+        ? 'text-xl md:text-xl leading-[1.85] font-bold '
         : isArabic
-            ? 'text-base md:text-lg leading-[1.85] text-neutral-600'
-            : 'text-sm md:text-base leading-relaxed text-neutral-600';
+            ? 'text-xl md:text-xl leading-[1.85] '
+            : 'text-xl md:text-xl leading-relaxed ';
 
     return (
         <section

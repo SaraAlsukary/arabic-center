@@ -1,13 +1,80 @@
-import { useState, useEffect } from 'react';
+import { useState, useEffect, lazy, Suspense } from 'react';
 import { useTranslation } from 'react-i18next';
+import { createBrowserRouter, RouterProvider, Navigate } from 'react-router-dom';
 import { motion, AnimatePresence } from 'framer-motion';
-import Header from './components/Header';
-import Hero from './components/Hero';
-import About from './components/About';
-import Services from './components/Services';
+import MainLayout from './layouts/MainLayout';
 
-function App() {
-  const { t, i18n } = useTranslation();
+const HomePage = lazy(() => import('./pages/Home'));
+const Teachers = lazy(() => import('./pages/Teachers'));
+// أضف بقية الصفحات بنفس الطريقة:
+// const Levels = lazy(() => import('./pages/Levels'));
+// const Subjects = lazy(() => import('./pages/Subjects'));
+// const Fees = lazy(() => import('./pages/Fees'));
+// const Questions = lazy(() => import('./pages/Questions'));
+// const Comments = lazy(() => import('./pages/Comments'));
+// const Support = lazy(() => import('./pages/Support'));
+// const MoreServices = lazy(() => import('./pages/MoreServices'));
+// const Login = lazy(() => import('./pages/Login'));
+
+function RouteFallback() {
+  return (
+    <div className="w-full py-24 flex items-center justify-center">
+      <div
+        className="w-10 h-10 rounded-full border-4 border-neutral-200 animate-spin"
+        style={{ borderTopColor: 'var(--main-color)' }}
+      />
+    </div>
+  );
+}
+
+const router = createBrowserRouter([
+  {
+    path: '/',
+    element: <MainLayout />,
+    children: [
+      {
+        index: true,
+        element: (
+          <Suspense fallback={<RouteFallback />}>
+            <HomePage />
+          </Suspense>
+        ),
+      },
+      {
+        path: 'home',
+        element: (
+          <Suspense fallback={<RouteFallback />}>
+            <HomePage />
+          </Suspense>
+        ),
+      },
+      {
+        path: 'teachers',
+        element: (
+          <Suspense fallback={<RouteFallback />}>
+            <Teachers />
+          </Suspense>
+        ),
+      },
+      // أضف باقي المسارات هنا:
+      // {
+      //   path: 'levels',
+      //   element: (
+      //     <Suspense fallback={<RouteFallback />}>
+      //       <Levels />
+      //     </Suspense>
+      //   ),
+      // },
+      {
+        path: '*',
+        element: <Navigate to="/" replace />,
+      },
+    ],
+  },
+]);
+
+export function App() {
+  const { i18n } = useTranslation();
   const [isLoading, setIsLoading] = useState(true);
 
   useEffect(() => {
@@ -20,14 +87,13 @@ function App() {
   useEffect(() => {
     const timer = setTimeout(() => {
       setIsLoading(false);
-    }, 1200); // مدة ظهور شاشة التحميل بالملي ثانية
+    }, 1200);
 
     return () => clearTimeout(timer);
   }, []);
 
   return (
     <div className="min-h-screen flex flex-col relative">
-      {/* شاشة التحميل */}
       <AnimatePresence mode="wait">
         {isLoading && (
           <motion.div
@@ -36,7 +102,7 @@ function App() {
             animate={{ opacity: 1 }}
             exit={{ opacity: 0 }}
             transition={{ duration: 0.45, ease: 'easeInOut' }}
-            className="fixed inset-0 z-50 flex flex-col items-center justify-center "
+            className="fixed inset-0 z-50 flex flex-col items-center justify-center bg-white"
           >
             <motion.div
               initial={{ opacity: 0.5, scale: 0.9 }}
@@ -63,30 +129,7 @@ function App() {
         )}
       </AnimatePresence>
 
-      {/* إخفاء الهيدر ومحتوى الصفحة أثناء التحميل */}
-      {!isLoading && (
-        <>
-          <Header />
-
-          <main className="flex-1">
-            <section id="home" className="w-full">
-              <Hero />
-            </section>
-
-            <section id="about" className="w-full">
-              <About />
-            </section>
-
-            <section id="our-services" className="min-h-screen py-16 px-4 max-w-7xl mx-auto">
-              <Services />
-            </section>
-
-            <section id="contact" className="min-h-screen py-16 px-4 max-w-7xl mx-auto">
-              <h2 className="text-2xl font-bold">{t('nav.contact')}</h2>
-            </section>
-          </main>
-        </>
-      )}
+      {!isLoading && <RouterProvider router={router} />}
     </div>
   );
 }

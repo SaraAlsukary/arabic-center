@@ -1,10 +1,18 @@
 {
   "nav": {
     "home": "Home",
-    "about": "About us",
-    "services": "Our services",
-    "contact": "Contact us",
-    "register": "Register now",
+    "about": "About Us",
+    "teachers": "Teachers",
+    "levels": "Levels",
+    "subjects": "Subjects",
+    "fees": "Fees",
+    "questions": "FAQ",
+    "comments": "Reviews",
+    "support": "Support",
+    "services": "More Services",
+    "more": "More",
+    "contact": "Contact Us",
+    "register": "Register Now",
     "login": "Login"
   },
   "about_section": {
@@ -37,5 +45,67 @@
         "desc": "Proofreading of scientific and literary texts and papers written in Arabic or Japanese."
       }
     }
+  },
+  "teachers_section": {
+    "title": "Teaching Staff",
+    "intro": "A blend of deep experience and knowledge of both the Arabic and Japanese languages and cultures… At the Japanese Language Academy, we take pride in a distinguished team of instructors who combine deep experience and knowledge in both Japanese and Arabic language and culture. Our teaching team includes a diverse group of professors, including Japanese instructors fluent in Arabic, giving our students a unique and comprehensive learning experience. Instructors at the Japanese Language Academy bring strong academic backgrounds and rich experience in teaching Japanese to Arabic speakers. Their deep understanding of both Japanese and Arabic cultures helps them teach the language and share Japanese culture in an interactive and engaging way. With their thorough knowledge of the structural differences between Arabic and Japanese, they provide explanations tailored to students' needs and help them overcome linguistic challenges. Our teaching team uses innovative methods—including interactive activities and modern educational tools—to foster a motivating learning environment that encourages exploration and active participation. We believe that understanding a language goes beyond grammar and vocabulary to include the customs and traditions that shape its essence, so we strive to make every lesson rich in valuable insights and cultural experiences that build effective communication and deeper cultural understanding. We are proud of our diverse team that strengthens cross-cultural understanding and builds a cultural bridge between the Arab world and Japan.",
+    "group_alt": "Teaching Staff",
+    "members": {
+      "t1": {
+        "name": "Prof. Yoko Tanaka:",
+        "lead": "Holds a Master's degree in Education from the University of Tokyo and has specialized in teaching Japanese to international learners for over 10 years. Fluent in Arabic, she works with Arab students to develop their speaking and effective communication skills.",
+        "details": []
+      },
+      "t2": {
+        "name": "Prof. Nahed Al-Mare'i",
+        "lead": "From a passion for the Japanese language to fulfilling an academic dream… I began my journey studying Japanese in 2009, earning a bachelor's degree from the Faculty of Arts and Humanities, Department of Japanese Language, at Damascus University. My first experience as a teaching assistant in the Japanese Language Department was a foundational step toward an academic career aimed at sharing the beauty and literature of this language with my students.",
+        "details": [
+          "During that period, I also worked as a Japanese language instructor at the Higher Institute of Languages at Damascus University, which strengthened my experience and deepened my knowledge of teaching Japanese to non-native speakers. My passion for Japanese culture led me to travel to Japan to continue my academic studies, where I earned a Master's degree in Japanese Literature from the University of Tsukuba in 2015, and continued to earn my Ph.D. in Japanese Literature from the same university in 2020. My years of study in Japan were rich in challenges and opportunities, introducing me to the depths of Japanese literature and culture beyond language alone and inspiring me to return home and help pass on this knowledge.",
+          "Currently, I serve as a faculty member at Damascus University, striving to provide enriching education that inspires students to understand and appreciate Japanese culture.",
+          "Working at the Japanese Language Academy is a key part of my future goals, as I aspire to nurture a new generation of Japanese learners among Arabic speakers and empower them to build cultural and academic bridges connecting the Japanese and Arab cultures."
+        ]
+      },
+      "t3": {
+        "name": "Prof. Mieko Nishiuchi",
+        "lead": "Japanese expertise with Arabic fluency for a distinguished learning experience…\nMy passion for the Arabic language and culture began early, and I spent years living and working in the Arab region, immersing myself in daily life and Arab culture and mastering the Arabic language.",
+        "details": [
+          "With my rich background combining traditional Japanese culture and a deep understanding of Arab culture, I aim to be a true cultural bridge enabling students to gain a genuine and deep grasp of Japanese.",
+          "As a Japanese teacher, I strive to make learning Japanese an interactive and engaging experience through innovative strategies that simplify core fundamentals and build skills for everyday and academic use.",
+          "Because I understand the challenges Arab students may face when learning Japanese, I use teaching approaches that connect Japanese words and concepts with their Arabic counterparts to strengthen comprehension and build student confidence.",
+          "Alongside my passion for teaching, I have extensive experience translating between Japanese, Arabic, and English, allowing me to explain vocabulary and expressions accurately across contexts for a well-rounded grasp of the language.",
+          "Recognizing the richness and nuances of Japanese expressions—much like in Arabic—I simplify complex concepts and make them accessible so learning becomes inspiring and professional.",
+          "Through teaching Japanese at the Japanese Language Academy, I aim to inspire everyone eager to learn this language and introduce them to Japan's culture, values, and traditions."
+        ]
+      },
+      "t4": {
+        "name": "Prof. Khaled Suleiman",
+        "lead": "From a journey between two languages to building a bridge between two cultures… When I began my academic journey at the Faculty of Economics at Damascus University, Japan felt like a distant country in the far east, and all I knew of Japanese were the unfamiliar characters and words seen while watching Japanese anime.",
+        "details": [
+          "Suddenly and without prior plan, I enrolled at the Higher Institute of Languages at Damascus University, taking my first steps into the world of Japanese where a fascinating and rich world opened up before me.",
+          "From there, I received a scholarship to study Japanese at Tokyo University of Foreign Studies, spending a year in Japan amid the beauty of the language and depth of culture and realizing that language is a key to understanding an entire society.",
+          "I then returned where I started with renewed passion and worked as a translator at the Japan International Cooperation Agency (JICA) office in Damascus, experiencing firsthand how translation connects languages, cultures, and people.",
+          "I did not stop there; carrying a lasting connection to that world, I returned to pursue graduate studies across universities and completed my Master's and Ph.D., making Japan a second home both spiritually and intellectually.",
+          "Today, serving as a professor of Arabic language and culture at Japanese universities and institutes and teaching Arabic–Japanese translation skills, each lecture feels like offering a bridge across continents between the Arab world and Japan.",
+          "At the Japanese Language Academy, I aim to continue this mission, share my journey with passionate learners, and help them build their own bridges to a rich culture."
+        ]
+      }
+    }
+  },
+  "footer": {
+    "center_name": "Arabic Services Center (ASC)",
+    "tagline": "Bridging linguistic and cultural communication between the Arab world and Japan.",
+    "quick_links": "Quick Links",
+    "nav": {
+      "about": "About Us",
+      "services": "Our Services"
+    },
+    "contact_title": "Contact Information",
+    "address": "Address: Terrace K&K 201, 2000-4 Higashinakano, Hachioji, Tokyo, Japan 192-0351",
+    "office_phone_label": "Tel",
+    "office_phone": "050-6866-1791",
+    "mobile_label": "Mobile",
+    "mobile": "+819018409625",
+    "email": "contact@arabicsc.com",
+    "copyright": "Copyright © 2022 Arabic Services Center. All Rights Reserved."
   }
 }
