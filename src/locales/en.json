@@ -1,10 +1,41 @@
 {
   "nav": {
     "home": "Home",
-    "about": "About Us",
-    "services": "Our Services",
-    "contact": "Contact Us",
-    "register": "Register Now",
+    "about": "About us",
+    "services": "Our services",
+    "contact": "Contact us",
+    "register": "Register now",
     "login": "Login"
+  },
+  "about_section": {
+    "eyebrow": "Arabic Language Services Center",
+    "title": "About us",
+    "p1": "We are a team of teachers of Arabic and Japanese languages, with long and rich experience in teaching Arabic and Japanese languages in different educational institutions and for age groups with different language levels. We have more than fifteen years of experience in the field of translation and interpreting, audio recording and narration, proofreading texts, scientific and literary research, and other works and activities related to the Arabic and Japanese languages.",
+    "p2": "Japanese culture is considered one of the cultures spread globally and widely, thanks to Japanese animation (anime), in addition to the various Japanese companies that export their products to many countries of the world, including Arab countries. But on the contrary, the interest in the Japanese language is limited to a small group of people in the Arab countries, and even this interest is almost non-existent in some of them. This is due to Japan's geographical distance from the Arab countries first, and to the great cultural and religious difference between the Arab countries and Japan second. We at the Arabic Language Services Center aim to bring Japan, its culture and language closer than ever before to the Arab world, by providing various types of services that help in that, starting with translation services from the Japanese language into Arabic and English and vice versa, passing through offering courses to study the Japanese language remotely (online), by Japanese professors who are fluent in the Arabic language, and ending with providing all kinds of consultations related to Japan and in various cultural, legal, commercial and other fields.",
+    "image_placeholder": "Image placeholder — set your image path such as /imgs/about.jpeg"
+  },
+  "services_section": {
+    "title": "Our services :",
+    "intro": "The Arabic Service Center (ASC) aims to provide various types of services related to the Arabic and Japanese language. Our main services are as follows.",
+    "items": {
+      "s1": {
+        "desc": "Translation from Arabic to other languages and vice versa."
+      },
+      "s2": {
+        "desc": "Consecutive and simultaneous interpretation from Arabic to Japanese and English and vice versa."
+      },
+      "s3": {
+        "desc": "Proofreading of texts translated from Arabic to other languages and vice versa."
+      },
+      "s4": {
+        "desc": "Audio or video recording in Arabic."
+      },
+      "s5": {
+        "desc": "Transcription of audio recordings in multiple languages ​​and translation of the transcribed text into Arabic or other languages"
+      },
+      "s6": {
+        "desc": "Proofreading of scientific and literary texts and papers written in Arabic or Japanese."
+      }
+    }
   }
 }
