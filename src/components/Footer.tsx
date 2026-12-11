@@ -19,65 +19,77 @@ export default function Footer() {
     const officePhone = t('footer.office_phone');
     const mobilePhone = t('footer.mobile');
     const email = t('footer.email');
+    const currentYear = new Date().getFullYear();
+
+    const footerLinks = [
+        { to: '/home', label: t('nav.home') },
+        { to: '/#about', label: t('footer.nav.about') },
+        { to: '/#services', label: t('footer.nav.services') },
+        { to: '/teachers', label: t('nav.teachers') },
+        { to: '/levels', label: t('nav.levels') },
+        { to: '/subjects', label: t('nav.subjects') },
+        { to: '/fees', label: t('nav.fees') },
+        { to: '/questions', label: t('nav.questions') },
+        { to: '/comments', label: t('nav.comments') },
+        { to: '/support', label: t('nav.support') },
+        { to: '/more-services', label: t('nav.services') },
+        { to: '/#contact', label: t('nav.register') },
+        { to: '/login', label: t('nav.login') },
+    ];
 
     return (
         <footer
             dir={isArabic ? 'rtl' : 'ltr'}
             className="w-full border-t border-white/15 bg-[#000000d1] text-neutral-100"
         >
-            <div className="mx-auto max-w-6xl px-4 sm:px-8 lg:px-20 pt-12 pb-8">
+            {/* القسم العلوي */}
+            <div className="mx-auto max-w-6xl px-4 sm:px-8 lg:px-20 pt-12 pb-10">
                 <motion.div
                     initial={{ opacity: 0, y: 18 }}
                     whileInView={{ opacity: 1, y: 0 }}
                     viewport={{ once: true, amount: 0.2 }}
                     transition={{ duration: 0.6, ease: [0.22, 1, 0.36, 1] }}
-                    className="grid grid-cols-1 md:grid-cols-12 gap-10 pb-10 border-b border-white/15"
+                    className="grid grid-cols-1 md:grid-cols-12 gap-10"
                 >
-                    {/* العمود الأول: اللوغو واسم المركز */}
-                    <div className="md:col-span-4 flex flex-col items-center lg:items-start text-center lg:text-start">
-                        <NavLink to="#" className="inline-flex items-center gap-3 group mb-4">
+                    {/* العمود الأول: اللوغو */}
+                    <div className="md:col-span-3 flex flex-col items-center lg:items-start text-center lg:text-start">
+                        <NavLink to="/home" className="inline-flex items-center gap-3 group mb-4">
                             <img
                                 src="/imgs/logo.webp"
                                 alt={t('footer.center_name')}
-                                className="h-40 sm:h-70 w-auto object-contain transition-transform duration-300 group-hover:scale-[1.03]"
+                                className="h-40 sm:h-52 w-auto object-contain transition-transform duration-300 group-hover:scale-[1.03]"
                             />
                         </NavLink>
                     </div>
 
-                    {/* العمود الثاني: روابط سريعة */}
-                    <div className="md:col-span-3">
+                    {/* العمود الثاني: جميع الروابط */}
+                    <div className="md:col-span-4">
                         <h4 className="text-base sm:text-lg font-bold text-center md:text-start text-white mb-2">
                             {t('footer.quick_links')}
                         </h4>
                         <div className="mb-4 h-[2px] w-12 mx-auto md:mx-0 rounded-full bg-[var(--main-color)]" />
 
-                        <ul className="space-y-2.5">
-                            <li>
-                                <NavLink
-                                    to="#about"
-                                    className={`${bodyTextClass} inline-flex items-center gap-2 transition-colors hover:text-[var(--main-color)]`}
-                                >
-                                    <span className="h-1.5 w-1.5 rounded-full bg-[var(--main-color)]" />
-                                    <span>{t('footer.nav.about')}</span>
-                                </NavLink>
-                            </li>
-                            <li>
-                                <NavLink
-                                    to="#services"
-                                    className={`${bodyTextClass} inline-flex items-center gap-2 transition-colors hover:text-[var(--main-color)]`}
-                                >
-                                    <span className="h-1.5 w-1.5 rounded-full bg-[var(--main-color)]" />
-                                    <span>{t('footer.nav.services')}</span>
-                                </NavLink>
-                            </li>
+                        <ul className="grid grid-cols-2 gap-x-4 gap-y-2.5">
+                            {footerLinks.map((link) => (
+                                <li key={`${link.to}-${link.label}`}>
+                                    <NavLink
+                                        to={link.to}
+                                        className={`${bodyTextClass} inline-flex items-center gap-2 transition-colors hover:text-[var(--main-color)]`}
+                                    >
+                                        <span className="h-1.5 w-1.5 shrink-0 rounded-full bg-[var(--main-color)]" />
+                                        <span>{link.label}</span>
+                                    </NavLink>
+                                </li>
+                            ))}
                         </ul>
                     </div>
+
                     {/* العمود الثالث: العنوان وأرقام التواصل */}
                     <div className="md:col-span-5">
                         <h4 className="text-base sm:text-lg text-center md:text-start font-bold text-white mb-2">
                             {t('footer.contact_title')}
                         </h4>
-                        <div className="mb-4 h-[2px]  mx-auto md:mx-0  w-12 rounded-full bg-[var(--main-color)]" />
+                        <div className="mb-4 h-[2px] mx-auto md:mx-0 w-12 rounded-full bg-[var(--main-color)]" />
 
                         <ul className="space-y-3.5">
                             {/* العنوان */}
@@ -97,13 +109,13 @@ export default function Footer() {
                                 </span>
                                 <div className={`${bodyTextClass} flex flex-wrap items-center gap-1.5`}>
                                     <span>{t('footer.office_phone_label')}:</span>
-                                    <NavLink
-                                        to={`tel:${officePhone.replace(/[^+\d]/g, '')}`}
+                                    <a
+                                        href={`tel:${officePhone.replace(/[^+\d]/g, '')}`}
                                         dir="ltr"
                                         className="font-semibold hover:text-[var(--main-color)] transition-colors"
                                     >
                                         {officePhone}
-                                    </NavLink>
+                                    </a>
                                 </div>
                             </li>
 
@@ -114,13 +126,13 @@ export default function Footer() {
                                 </span>
                                 <div className={`${bodyTextClass} flex flex-wrap items-center gap-1.5`}>
                                     <span>{t('footer.mobile_label')}:</span>
-                                    <NavLink
-                                        to={`tel:${mobilePhone.replace(/[^+\d]/g, '')}`}
+                                    <a
+                                        href={`tel:${mobilePhone.replace(/[^+\d]/g, '')}`}
                                         dir="ltr"
                                         className="font-semibold hover:text-[var(--main-color)] transition-colors"
                                     >
                                         {mobilePhone}
-                                    </NavLink>
+                                    </a>
                                 </div>
                             </li>
 
@@ -129,24 +141,26 @@ export default function Footer() {
                                 <span className="flex h-8 w-8 shrink-0 items-center justify-center rounded-lg border border-white/15 bg-white/5 text-[var(--main-color)]">
                                     <Mail className="h-4 w-4" />
                                 </span>
-                                <NavLink
-                                    to={`mailto:${email}`}
+                                <a
+                                    href={`mailto:${email}`}
                                     dir="ltr"
                                     className={`${bodyTextClass} font-semibold hover:text-[var(--main-color)] transition-colors`}
                                 >
                                     {email}
-                                </NavLink>
+                                </a>
                             </li>
                         </ul>
                     </div>
                 </motion.div>
+            </div>
 
-                {/* شريط حقوق النشر */}
-                <div className="bg-[#00000033] pt-6 flex flex-col sm:flex-row items-center justify-center text-center">
-                    <p dir="ltr" className="text-md sm:text-md text-neutral-400">
-                        {t('footer.copyright')}
-                    </p>
-                </div>
+            {/* شريط حقوق النشر بكامل العرض وبداية من الخط مباشرة */}
+            <div className="w-full border-t border-white/15 bg-[#00000080] py-5 px-4 flex items-center justify-center text-center">
+                <p className="w-full text-sm sm:text-base text-neutral-300 leading-relaxed">
+                    <span dir="ltr" className="inline-block">
+                        {t('footer.copyright').replace(/\d{4}/, String(currentYear))}
+                    </span>
+                </p>
             </div>
         </footer>
     );
