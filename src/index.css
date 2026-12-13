@@ -47,3 +47,21 @@ html {
     font-family: var(--font-active);
   }
 }
+/* شريط التمرير بالهوية البصرية الخضراء */
+::-webkit-scrollbar {
+    width: 12px;
+}
+
+::-webkit-scrollbar-track {
+    background-color: #fdfdfd; /* أو اجعله transparent إذا أردت ظهور خلفية الصفحة */
+}
+
+::-webkit-scrollbar-thumb {
+    background-color: var(--main-color);
+    border-radius: 6px;
+    border: 2px solid var(--yellow-color);
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background-color: #256e3f; /* درجة أغمق من الأخضر الأساسي عند التحويم */
+}

@@ -107,5 +107,181 @@
     "mobile": "+819018409625",
     "email": "contact@arabicsc.com",
     "copyright": "Copyright © 2022 Arabic Services Center. All Rights Reserved."
+  },
+  "levels_section": {
+    "title": "Study Levels",
+    "intro": "The Japanese Language Academy offers a comprehensive study program for learning Japanese, designed specifically for Arabic speakers. The program is divided into several levels starting from the basics up to fluency, meeting different learner needs and building skills progressively. Study levels at the Japanese Language Academy are divided as follows:",
+    "items": {
+      "l1": {
+        "title": "1. Beginner Levels",
+        "description": "Beginner levels at the Japanese Language Academy are the starting point for learners new to Japanese. Students learn basic scripts (Hiragana and Katakana), pronunciation basics, core grammar, and foundational Kanji to understand simple sentences and everyday expressions while building listening and speaking confidence. They are divided into the following four levels:",
+        "subLevels": [
+          "1- Basic Beginner Level (J1)",
+          "2- Intermediate Beginner Level (J2)",
+          "3- Upper-Beginner Level (J3)",
+          "4- Advanced Beginner Level (J4)"
+        ]
+      },
+      "l2": {
+        "title": "2. Intermediate Levels",
+        "description": "After completing beginner levels, students move to intermediate levels where they construct more complex sentences and use varied grammatical structures. Learners expand vocabulary and expressions for daily life and unfamiliar situations, while developing reading comprehension with more Kanji across simple to intermediate texts. They are divided into the following four levels:",
+        "subLevels": [
+          "1- Pre-Intermediate Level (J5)",
+          "2- Basic Intermediate Level (J6)",
+          "3- Upper-Intermediate Level (J7)",
+          "4- Proficient Intermediate Level (J8)"
+        ]
+      },
+      "l3": {
+        "title": "3. Advanced Levels",
+        "description": "At the advanced levels, students understand and use Japanese in complex spoken and written contexts. Focus shifts to refining language skills through advanced structures and expanding technical and cultural vocabulary to communicate fluently in work, study, and everyday settings. They are divided into the following four levels:",
+        "subLevels": [
+          "1- Pre-Advanced Level (J9)",
+          "2- Intermediate Advanced Level (J10)",
+          "3- Basic Advanced Level (J11)",
+          "4- Proficient Advanced Level (J12)"
+        ]
+      },
+      "l4": {
+        "title": "4. Professional Levels",
+        "description": "Professional levels serve learners aiming to use Japanese proficiently in academic and career settings. Training focuses on complex texts such as academic research, specialized articles, and professional reports, alongside workplace communication including formal emails and reports. They are divided into the following four levels:",
+        "subLevels": [
+          "1- Pre-Professional Level (J13)",
+          "2- Intermediate Professional Level (J14)",
+          "3- Basic Professional Level (J15)",
+          "4- Advanced Professional Level (J16)"
+        ]
+      }
+    },
+    "skills_intro": "Every level at the Japanese Language Academy includes a comprehensive curriculum covering core language skills—reading, writing, listening, and speaking—tailored to each student's pace and needs. Language skills are divided as follows:",
+    "skills": {
+      "s1": {
+        "title": "1. Reading Skills:",
+        "text": "Reading skills cover diverse Japanese texts from simple passages to advanced material. Learners start with Hiragana and Katakana, progress to short sentences and texts with Kanji, and advance to literary and scientific texts with complex vocabulary and structures."
+      },
+      "s2": {
+        "title": "2. Writing Skills:",
+        "text": "Writing skills develop accurate expression using academic and workplace styles, progressing from simple sentences to essays, academic and professional reports, and formal Japanese business correspondence."
+      },
+      "s3": {
+        "title": "3. Listening Skills:",
+        "text": "Listening skills are emphasized across all levels, progressing from simple everyday conversations to advanced dialogues and lectures with formal and technical vocabulary through practical comprehension exercises."
+      },
+      "s4": {
+        "title": "4. Speaking Skills:",
+        "text": "Speaking skills build confidence when communicating with Japanese speakers across daily conversations and academic or professional discussions, focusing on clear pronunciation and context-appropriate expression."
+      }
+    },
+    "outro": "All these skills are taught at the Japanese Language Academy under specialized instructors who provide ongoing guidance, individual progress assessments, and tailored support so each student advances effectively at their own pace."
+  },
+  "subjects_section": {
+    "title": "Our Study Materials Include:",
+    "image_alt": "Study Materials",
+    "items": {
+      "m1": {
+        "title": "Interactive E-Books",
+        "desc": "Include exercises and quizzes for every level, with downloadable content you can read anytime."
+      },
+      "m2": {
+        "title": "Recorded Educational Videos",
+        "desc": "Allow you to follow lessons according to your own schedule."
+      },
+      "m3": {
+        "title": "Live Online Sessions",
+        "desc": "With specialized instructors to ask questions and get clear explanations."
+      }
+    }
+  },
+  "fees_section": {
+    "title": "Tuition Fees:",
+    "image_alt": "Japanese Language Academy",
+    "lead": "At the Japanese Language Academy, we believe that the opportunity to learn Japanese should be accessible to everyone regardless of financial or living circumstances. Therefore, the Academy does not seek financial profit, but aims to empower students to learn Japanese at the highest standard of quality and mastery, prioritizing learners worldwide who have limited access to specialized educational centers or universities.",
+    "intro_paragraphs": [
+      "Based on this vision, tuition fees at the Japanese Language Academy are set symbolically to cover only essential administrative expenses. Instructors teach on a near-voluntary basis out of genuine dedication to sharing the Japanese language without profit motives.",
+      "In addition, the Japanese Language Academy supports outstanding students through special merit scholarships, granting the top-performing student in each level the opportunity to advance to the next level fully funded by the Academy.",
+      "We also pay special attention to students living in conflict zones or facing severe financial hardship by offering dedicated need-based scholarships.",
+      "Through these policies, the Japanese Language Academy strives to make learning Japanese accessible to as many learners worldwide as possible within a fair and inclusive educational environment.",
+      "Tuition fees are standardized across all individual levels, with flexible enrollment options allowing students either to register per individual level or choose a comprehensive multi-level bundle at a reduced rate."
+    ],
+    "labels": {
+      "hours": "Study Hours",
+      "class_size": "Class Size",
+      "fee": "Tuition Fee",
+      "register_prefix": "Please click",
+      "register_link": "here",
+      "register_suffix": "to proceed to the registration page."
+    },
+    "packages": {
+      "j1": {
+        "title": "Basic Beginner Level (J1)",
+        "description": "Students start learning Japanese from scratch, mastering Hiragana and Katakana, accurate pronunciation, self-introductions, greetings, and basic personal information.",
+        "goals_title": "Objectives:",
+        "goals": [
+          "Learn basic scripts (Hiragana and Katakana)",
+          "Introduce oneself using simple nominal sentences",
+          "Understand core grammar and basic sentence structure",
+          "Build essential vocabulary for greetings, work, and daily routines"
+        ],
+        "hours": "30 study hours (2 sessions per week, 1.5 hours per session).",
+        "class_size": "Minimum 4 students and maximum 10 students per class.",
+        "fee": "30,000 JPY or the equivalent in the student's local currency.",
+        "register_label": "Register for this level"
+      },
+      "j2": {
+        "title": "Intermediate Beginner Level (J2)",
+        "description": "Students continue building vocabulary and more structured sentences, learning how to ask questions, use past and future verb forms, and handle everyday situations such as shopping and ordering at restaurants.",
+        "goals_title": "Objectives:",
+        "goals": [
+          "Master past and future verb conjugations",
+          "Form questions using interrogative particles and words",
+          "Expand comprehension of everyday conversations",
+          "Learn to read and write 40 Kanji characters"
+        ],
+        "hours": "30 study hours (2 sessions per week, 1.5 hours per session).",
+        "class_size": "Minimum 4 students and maximum 10 students per class.",
+        "fee": "30,000 JPY or the equivalent in the student's local currency.",
+        "register_label": "Register for this level"
+      },
+      "j16": {
+        "title": "Advanced Professional Level (J16)",
+        "description": "Focuses on using Japanese in advanced academic and professional environments, discussing complex political and economic issues, and writing professional analytical reports.",
+        "goals_title": "Focus Areas:",
+        "goals": [
+          "Discuss advanced political and economic topics",
+          "Write professional analyses and reports",
+          "Master specialized terminology in economics and politics",
+          "Develop academic research skills in Japanese"
+        ],
+        "hours": "30 study hours (2 sessions per week, 1.5 hours per session).",
+        "class_size": "Minimum 4 students and maximum 10 students per class.",
+        "fee": "30,000 JPY or the equivalent in the student's local currency.",
+        "register_label": "Register for this level"
+      },
+      "pro_bundle": {
+        "title": "Professional Levels Bundle",
+        "badge": "All-Inclusive Bundle",
+        "description": "Covers all levels from J13 to J16, enabling students to interact proficiently in advanced academic and workplace settings and handle specialized professional and research tasks.",
+        "goals_title": "Focus Areas:",
+        "goals": [
+          "Strengthen negotiation and management skills in professional settings",
+          "Write academic and executive-level reports",
+          "Navigate complex political and economic subjects",
+          "Enhance academic communication with native speakers"
+        ],
+        "hours": "120 study hours (2 sessions per week, 1.5 hours per session).",
+        "fee": "100,000 JPY or the equivalent in the student's local currency.",
+        "register_label": "Register for this bundle"
+      }
+    },
+    "payment_title": "Available Payment Methods:",
+    "notes": {
+      "title": "Important Notes:",
+      "items": [
+        "When 11 or more students enroll in the same level, classes are divided into two or more groups to maintain optimal class size.",
+        "All tuition fees include access to digital study materials, interactive exercises, and direct instructor support.",
+        "Tuition fees are non-refundable once the course has commenced.",
+        "A 25% tuition refund is available when enrolling in one of the comprehensive multi-level bundles."
+      ]
+    }
   }
 }

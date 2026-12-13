@@ -7,9 +7,9 @@ import MainLayout from './layouts/MainLayout';
 const HomePage = lazy(() => import('./pages/Home'));
 const Teachers = lazy(() => import('./pages/Teachers'));
 // أضف بقية الصفحات بنفس الطريقة:
-// const Levels = lazy(() => import('./pages/Levels'));
-// const Subjects = lazy(() => import('./pages/Subjects'));
-// const Fees = lazy(() => import('./pages/Fees'));
+const Levels = lazy(() => import('./pages/Levels'));
+const Subjects = lazy(() => import('./pages/Subjects'));
+const Fees = lazy(() => import('./pages/Fees'));
 // const Questions = lazy(() => import('./pages/Questions'));
 // const Comments = lazy(() => import('./pages/Comments'));
 // const Support = lazy(() => import('./pages/Support'));
@@ -57,14 +57,30 @@ const router = createBrowserRouter([
         ),
       },
       // أضف باقي المسارات هنا:
-      // {
-      //   path: 'levels',
-      //   element: (
-      //     <Suspense fallback={<RouteFallback />}>
-      //       <Levels />
-      //     </Suspense>
-      //   ),
-      // },
+      {
+        path: 'levels',
+        element: (
+          <Suspense fallback={<RouteFallback />}>
+            <Levels />
+          </Suspense>
+        ),
+      },
+      {
+        path: 'subjects',
+        element: (
+          <Suspense fallback={<RouteFallback />}>
+            <Subjects />
+          </Suspense>
+        ),
+      },
+      {
+        path: 'fees',
+        element: (
+          <Suspense fallback={<RouteFallback />}>
+            <Fees />
+          </Suspense>
+        ),
+      },
       {
         path: '*',
         element: <Navigate to="/" replace />,
