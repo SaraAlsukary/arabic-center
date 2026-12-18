@@ -47,21 +47,43 @@ html {
     font-family: var(--font-active);
   }
 }
+
 /* شريط التمرير بالهوية البصرية الخضراء */
 ::-webkit-scrollbar {
-    width: 12px;
+  width: 12px;
 }
 
 ::-webkit-scrollbar-track {
-    background-color: #fdfdfd; /* أو اجعله transparent إذا أردت ظهور خلفية الصفحة */
+  background-color: #fdfdfd;
+  /* أو اجعله transparent إذا أردت ظهور خلفية الصفحة */
 }
 
 ::-webkit-scrollbar-thumb {
-    background-color: var(--main-color);
-    border-radius: 6px;
-    border: 2px solid var(--yellow-color);
+  background-color: var(--main-color);
+  border-radius: 6px;
+  border: 2px solid var(--yellow-color);
 }
 
 ::-webkit-scrollbar-thumb:hover {
-    background-color: #256e3f; /* درجة أغمق من الأخضر الأساسي عند التحويم */
+  background-color: #256e3f;
+  /* درجة أغمق من الأخضر الأساسي عند التحويم */
+}
+
+.choices__inner {
+  min-height: 45px;
+  display: flex;
+  align-items: center;
+  background-color: #f5f7f7;
+  /* border: 2px solid #C5A059; */
+  border-radius: 5px;
+  /* color: ; */
+}
+
+
+
+[dir=rtl] .choices__list--dropdown .choices__item,
+[dir=rtl] .choices__list[aria-expanded] .choices__item {
+  padding: 0;
+  padding-top: 10px;
+  padding-bottom:10px;
 }

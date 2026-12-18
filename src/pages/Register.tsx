@@ -535,16 +535,16 @@ export default function Register_account() {
 
                             <div className="mb-4">
                                 <label className={labelClasses}>{t("register_page.phone")}</label>
-                                <div className="flex flex-col sm:flex-row gap-2 w-full">
+                                <div className="flex flex-row items-start gap-2 w-full">
                                     <input
                                         type="tel"
                                         name="phone"
                                         value={formData.phone}
                                         onChange={handleChange}
                                         dir="ltr"
-                                        className={`${inputClasses} flex-grow h-[52px]`}
+                                        className={`${inputClasses} flex-1 min-w-0 h-[52px]`}
                                     />
-                                    <div className="w-full sm:w-1/3 min-w-[180px] [&_.choices__inner]:!text-base [&_.choices__item]:!text-base">
+                                    <div className="w-[140px] sm:min-w-[170px] shrink-0 [&_.choices__inner]:!min-h-[52px] [&_.choices__inner]:!text-sm sm:[&_.choices__inner]:!text-base [&_.choices__item]:!text-sm sm:[&_.choices__item]:!text-base">
                                         <select ref={countrySelectDialRef} dir="ltr" className={`${inputClasses} w-full`} />
                                     </div>
                                 </div>
@@ -552,7 +552,6 @@ export default function Register_account() {
                                     <span className="text-red-700 font-semibold text-sm mt-1 block">{phoneError}</span>
                                 )}
                             </div>
-
                             <div className="mb-4">
                                 <label className={labelClasses}>{requiredStar} {t("register_page.email")}</label>
                                 <input
@@ -599,7 +598,7 @@ export default function Register_account() {
                                         type="button"
                                         onClick={togglePasswordVisibility}
                                         aria-label={passwordVisible ? t("register_page.hide_password") : t("register_page.show_password")}
-                                        className="absolute inset-y-0 end-2 my-auto h-9 w-9 flex items-center justify-center rounded-lg text-emerald-800 bg-emerald-50/90 hover:bg-amber-100 hover:text-amber-700 transition-colors cursor-pointer"
+                                        className="absolute inset-y-0 start-2 my-auto h-9 w-9 flex items-center justify-center rounded-lg text-emerald-800 bg-emerald-50/90 hover:bg-amber-100 hover:text-amber-700 transition-colors cursor-pointer"
                                     >
                                         {passwordVisible ? <FaEyeSlash size={20} /> : <IoEyeSharp size={20} />}
                                     </button>
@@ -642,7 +641,7 @@ export default function Register_account() {
                                         type="button"
                                         onClick={toggleConfirmPasswordVisibility}
                                         aria-label={confirmPasswordVisible ? t("register_page.hide_password") : t("register_page.show_password")}
-                                        className="absolute inset-y-0 end-2 my-auto h-9 w-9 flex items-center justify-center rounded-lg text-emerald-800 bg-emerald-50/90 hover:bg-amber-100 hover:text-amber-700 transition-colors cursor-pointer"
+                                        className="absolute inset-y-0 !start-2 my-auto h-9 w-9 flex items-center justify-center rounded-lg text-emerald-800 bg-emerald-50/90 hover:bg-amber-100 hover:text-amber-700 transition-colors cursor-pointer"
                                     >
                                         {confirmPasswordVisible ? <FaEyeSlash size={20} /> : <IoEyeSharp size={20} />}
                                     </button>
