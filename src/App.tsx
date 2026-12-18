@@ -4,17 +4,19 @@ import { createBrowserRouter, RouterProvider, Navigate } from 'react-router-dom'
 import { motion, AnimatePresence } from 'framer-motion';
 import MainLayout from './layouts/MainLayout';
 
+
 const HomePage = lazy(() => import('./pages/Home'));
 const Teachers = lazy(() => import('./pages/Teachers'));
 // أضف بقية الصفحات بنفس الطريقة:
 const Levels = lazy(() => import('./pages/Levels'));
 const Subjects = lazy(() => import('./pages/Subjects'));
 const Fees = lazy(() => import('./pages/Fees'));
-// const Questions = lazy(() => import('./pages/Questions'));
-// const Comments = lazy(() => import('./pages/Comments'));
-// const Support = lazy(() => import('./pages/Support'));
-// const MoreServices = lazy(() => import('./pages/MoreServices'));
-// const Login = lazy(() => import('./pages/Login'));
+const Questions = lazy(() => import('./pages/Questions'));
+const Comments = lazy(() => import('./pages/Comments'));
+const Support = lazy(() => import('./pages/Support'));
+const MoreServices = lazy(() => import('./pages/MoreServices'));
+const Login = lazy(() => import('./pages/Login'));
+const Register = lazy(() => import('./pages/Register'));
 
 function RouteFallback() {
   return (
@@ -49,6 +51,22 @@ const router = createBrowserRouter([
         ),
       },
       {
+        path: 'login',
+        element: (
+          <Suspense fallback={<RouteFallback />}>
+            <Login />
+          </Suspense>
+        ),
+      },
+      {
+        path: 'register',
+        element: (
+          <Suspense fallback={<RouteFallback />}>
+            <Register />
+          </Suspense>
+        ),
+      },
+      {
         path: 'teachers',
         element: (
           <Suspense fallback={<RouteFallback />}>
@@ -78,6 +96,39 @@ const router = createBrowserRouter([
         element: (
           <Suspense fallback={<RouteFallback />}>
             <Fees />
+          </Suspense>
+        ),
+      },
+
+      {
+        path: 'questions',
+        element: (
+          <Suspense fallback={<RouteFallback />}>
+            <Questions />
+          </Suspense>
+        ),
+      },
+
+      {
+        path: 'comments',
+        element: (
+          <Suspense fallback={<RouteFallback />}>
+            <Comments />
+          </Suspense>
+        ),
+      }, {
+        path: "more-services",
+        element: (
+          <Suspense fallback={<RouteFallback />}>
+            <MoreServices />
+          </Suspense>
+        ),
+      },
+      {
+        path: "support",
+        element: (
+          <Suspense fallback={<RouteFallback />}>
+            <Support />
           </Suspense>
         ),
       },

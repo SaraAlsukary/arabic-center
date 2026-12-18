@@ -238,13 +238,13 @@ export default function Header() {
             <div className="flex flex-col gap-2 w-36 xl:w-40">
               <Link
                 to="/register"
-                className="w-full py-2 px-4 rounded-xl bg-[var(--main-color)] hover:opacity-90 text-white font-extrabold text-sm xl:text-base whitespace-nowrap text-center shadow-sm transition-all active:scale-95"
+                className="w-full py-1 px-4 rounded-xl bg-[var(--main-color)] hover:opacity-90 text-white font-extrabold text-md xl:text-lg whitespace-nowrap text-center shadow-sm transition-all active:scale-95"
               >
                 {t('nav.register')}
               </Link>
               <Link
                 to="/login"
-                className="w-full py-2 px-4 rounded-xl bg-[var(--yellow-color)] hover:opacity-90 text-white font-extrabold text-sm xl:text-base whitespace-nowrap text-center shadow-sm transition-all active:scale-95"
+                className="w-full py-1 px-4 rounded-xl bg-[var(--yellow-color)] hover:opacity-90 text-white font-extrabold text-md xl:text-lg whitespace-nowrap text-center shadow-sm transition-all active:scale-95"
               >
                 {t('nav.login')}
               </Link>

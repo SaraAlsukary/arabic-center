@@ -7,13 +7,115 @@
     "subjects": "Subjects",
     "fees": "Fees",
     "questions": "FAQ",
-    "comments": "Reviews",
+    "comments": "Students reviews",
     "support": "Support",
     "services": "More Services",
     "more": "More",
     "contact": "Contact Us",
     "register": "Register Now",
     "login": "Login"
+  },
+  "register_page": {
+    "title": "Create Account",
+    "first_name": "First Name:",
+    "last_name": "Last Name:",
+    "country": "Country of Residence:",
+    "country_placeholder": "Select a country",
+    "dial_placeholder": "Dial code",
+    "age": "Age:",
+    "age_placeholder": "Select age",
+    "gender": "Gender:",
+    "gender_placeholder": "Select gender",
+    "gender_male": "Male",
+    "gender_female": "Female",
+    "education_level": "Education Level:",
+    "education_placeholder": "Select education level",
+    "education_options": {
+      "elementary": "Elementary School",
+      "middle": "Middle School",
+      "high": "High School",
+      "university": "University Degree",
+      "institute": "Technical Institute",
+      "master": "Master's Degree",
+      "phd": "Doctorate (PhD)"
+    },
+    "japanese_level": "Japanese Language Level:",
+    "japanese_level_placeholder": "Select Japanese level",
+    "level_hint_before": "Please click",
+    "level_hint_link": "here",
+    "level_hint_after": "to view study level details.",
+    "phone": "Phone Number:",
+    "email": "Email Address:",
+    "confirm_email": "Confirm Email Address:",
+    "password": "Password:",
+    "confirm_password": "Confirm Password:",
+    "show_password": "Show password",
+    "hide_password": "Hide password",
+    "submit_button": "Create Account",
+    "submitting": "Creating account...",
+    "registered_toast": "Registered successfully. Check your email to verify your account.",
+    "criteria": {
+      "length": "• Must be at least 8 characters long.",
+      "length_ok": "✓ At least 8 characters long.",
+      "upper": "• Must include at least one uppercase letter.",
+      "upper_ok": "✓ Includes at least one uppercase letter.",
+      "lower": "• Must include at least one lowercase letter.",
+      "lower_ok": "✓ Includes at least one lowercase letter.",
+      "number": "• Must include at least one number.",
+      "number_ok": "✓ Includes at least one number.",
+      "special": "• Must include at least one special character (!@#$%^&*~-_.).",
+      "special_ok": "✓ Includes at least one special character."
+    },
+    "errors": {
+      "country_required": "Please select a country.",
+      "email_mismatch": "Email addresses must be valid and matching.",
+      "invalid_phone": "Invalid phone number for the selected country.",
+      "password_mismatch": "Passwords do not match",
+      "password_criteria": "Password must meet all requirements listed below.",
+      "paste_disabled": "Pasting is not allowed here."
+    },
+    "otp": {
+      "title": "Verify Email",
+      "sent_to": "Verification code sent to:",
+      "label": "Verification Code (OTP):",
+      "verify_button": "Verify Account",
+      "verifying": "Verifying...",
+      "resend_button": "Resend Verification Code",
+      "resending": "Resending code...",
+      "verified_toast": "Email verified successfully",
+      "resent_toast": "Verification code resent"
+    }
+  },
+  "register_header": {
+    "title": "How to Register:",
+    "subtitle": "The registration process at our academy is simple and flexible, consisting of the following steps:",
+    "steps": [
+      {
+        "id": 1,
+        "title": "Create a Free Account:",
+        "desc": "Fill out the registration form to create an account at the Arab Academy, and you will receive a confirmation email to activate it."
+      },
+      {
+        "id": 2,
+        "title": "Placement Test:",
+        "desc": "Take the free online placement test to determine your appropriate study level."
+      },
+      {
+        "id": 3,
+        "title": "Choose the Right Course:",
+        "desc": "Based on your placement test results, choose the course that best fits your goals and start enrolling."
+      },
+      {
+        "id": 4,
+        "title": "Complete Payment:",
+        "desc": "Complete your payment using the available online methods (credit cards, PayPal, bank transfer)."
+      },
+      {
+        "id": 5,
+        "title": "Access Your Lessons:",
+        "desc": "After payment, you will get immediate access to the learning platform so you can start right away."
+      }
+    ]
   },
   "about_section": {
     "eyebrow": "Arabic Language Services Center",
@@ -281,6 +383,260 @@
         "All tuition fees include access to digital study materials, interactive exercises, and direct instructor support.",
         "Tuition fees are non-refundable once the course has commenced.",
         "A 25% tuition refund is available when enrolling in one of the comprehensive multi-level bundles."
+      ]
+    }
+  },
+  "faq_section": {
+    "title": "Why should I enroll my children in the Japanese Language Academy?",
+    "items": [
+      {
+        "title": "1. What is the Japanese Language Academy?",
+        "content": "The Japanese Language Academy is an online educational platform specialized in teaching Japanese to Arabic speakers. It offers courses from beginner to advanced levels, allowing students to learn from both Japanese- and Arabic-speaking instructors."
+      },
+      {
+        "title": "2. What sets the Japanese Language Academy apart from others?",
+        "content": "It is the first comprehensive platform dedicated to teaching Japanese to Arabic speakers worldwide, focusing on live classes with bilingual/native instructors and curricula tailored to Arabic speakers' needs, while integrating Japanese culture for deeper contextual understanding."
+      },
+      {
+        "title": "3. What study levels are available?",
+        "content": "We offer multiple levels ranging from introductory courses for complete beginners up to advanced levels focused on complex skills such as fluent conversation and academic writing."
+      },
+      {
+        "title": "4. How many weekly classes are there, and how long is each session?",
+        "content": "Each level offers up to two classes per week, with each session lasting 90 minutes to balance comprehension and consistency."
+      },
+      {
+        "title": "5. Can I learn Japanese from scratch?",
+        "content": "Yes. Introductory courses teach kana, core vocabulary, and simplified grammar so learners can progress smoothly to higher levels."
+      },
+      {
+        "title": "6. Who are the instructors?",
+        "content": "Our faculty includes experienced Japanese and Arab educators. Native Japanese teachers share authentic cultural and linguistic nuances, while Arab specialists in Japanese language and literature explain concepts clearly for Arabic speakers."
+      },
+      {
+        "title": "7. What is the registration process?",
+        "content": "Students register by filling out the online registration form and selecting their level. Our team then contacts them to confirm enrollment and share onboarding instructions."
+      },
+      {
+        "title": "8. How much do the courses cost?",
+        "content": "Tuition varies by level and required hours. Pricing details are available in the Fees section of the website."
+      },
+      {
+        "title": "9. Are certificates awarded after completing levels?",
+        "content": "Yes. Students receive completion certificates after passing each level to document their progress."
+      },
+      {
+        "title": "10. Can I join at any time?",
+        "content": "Yes. Registration is open year-round with flexible start dates based on each student's level and needs."
+      },
+      {
+        "title": "11. What is the teaching methodology?",
+        "content": "We combine Japanese-as-a-foreign-language curricula with interactive live online lessons emphasizing communication and practice, supported by digital materials and references."
+      },
+      {
+        "title": "12. How are students evaluated?",
+        "content": "Assessment includes short quizzes and practical projects during each level, plus a final exam."
+      },
+      {
+        "title": "13. Is support available outside class hours?",
+        "content": "Yes. Students can reach out via communication groups or email for questions and extra assistance."
+      },
+      {
+        "title": "14. Which online platform is used for teaching?",
+        "content": "Classes run on an interactive platform featuring screen sharing, a whiteboard, peer/teacher interaction, and lesson recordings for later review."
+      },
+      {
+        "title": "15. Are placement tests offered before starting?",
+        "content": "Yes. A free placement test is available for new students to recommend the most suitable level."
+      },
+      {
+        "title": "16. How long does each level take?",
+        "content": "Duration depends on curriculum scope and student pace, typically 3 to 4 months at two sessions per week."
+      },
+      {
+        "title": "17. Does the academy focus on dialects or only standard Japanese?",
+        "content": "Instruction centers on standard Japanese (標準語), with brief introductions to regional dialects (方言) to broaden linguistic awareness."
+      },
+      {
+        "title": "18. Do lessons cover all skills or only specific ones like speaking?",
+        "content": "Lessons cover reading, writing, listening, and speaking alongside grammar and vocabulary tailored to each level."
+      },
+      {
+        "title": "19. Are there lessons on Japanese culture?",
+        "content": "Yes. Dedicated cultural sessions cover customs, traditions, art, history, and social etiquette."
+      },
+      {
+        "title": "20. Do I need to buy textbooks?",
+        "content": "Most materials are provided digitally, though learners may optionally purchase established series such as Genki or Minna no Nihongo for self-study."
+      },
+      {
+        "title": "21. Are private lessons available?",
+        "content": "Yes. One-on-one tutoring is available and customized to individual goals or exam prep."
+      },
+      {
+        "title": "22. Do you offer JLPT preparation courses?",
+        "content": "Yes. Targeted JLPT prep courses cover reading, grammar, vocabulary, and listening."
+      },
+      {
+        "title": "23. Can I change my level if needed?",
+        "content": "Yes. Instructors review transfer requests and reassess the student to place them in the best-fitting level."
+      },
+      {
+        "title": "24. What are the refund policies upon withdrawal?",
+        "content": "Refund terms are flexible based on elapsed duration and withdrawal timing; please review the refund policy before enrolling."
+      },
+      {
+        "title": "25. How are students with learning difficulties supported?",
+        "content": "Extra support includes review sessions, tutoring, and academic advisors tailored to individual needs."
+      },
+      {
+        "title": "26. Are classes recorded for later viewing?",
+        "content": "Yes. Most sessions are recorded so students can revisit them anytime."
+      },
+      {
+        "title": "27. Can I study from a phone or tablet?",
+        "content": "Yes. Lessons are accessible across desktops, smartphones, and tablets."
+      },
+      {
+        "title": "28. Do I need to be available full-time?",
+        "content": "No. Flexible schedules accommodate working professionals and busy commitments."
+      },
+      {
+        "title": "29. Are the certificates accredited?",
+        "content": "Certificates are official completion certificates from the academy. For international proficiency recognition, students can prepare for the JLPT with us."
+      },
+      {
+        "title": "30. What is the class size?",
+        "content": "Classes are kept small—capped at 10 students—to ensure direct interaction with the instructor."
+      },
+      {
+        "title": "31. What payment methods are available?",
+        "content": "Payments are accepted via credit cards, bank transfers, and e-payment services such as PayPal, with full details provided at registration."
+      }
+    ]
+  },
+  "comments_section": {
+    "title": "What Our Students Say About the Japanese Language Academy",
+    "image_alt": "Japanese Language Academy student reviews",
+    "loading": "Loading comments...",
+    "prev": "Previous",
+    "next": "Next",
+    "go_to_slide": "Go to slide {{index}}"
+  },
+  "more_services_section": {
+    "title": "Additional Services:",
+    "image_alt": "Additional services at the Japanese Language Academy",
+    "items": [
+      {
+        "title": "Japanese Culture Workshops:",
+        "description": "We offer monthly workshops covering diverse topics such as popular culture, Japanese traditions, and the history of Japan."
+      },
+      {
+        "title": "Business Japanese Courses:",
+        "description": "Designed for learners who want to strengthen their language skills for Japanese workplace environments."
+      }
+    ]
+  },
+  "support_section": {
+    "title": "Technical Support:",
+    "image_alt": "Technical support for the Japanese Language Academy",
+    "paragraphs": [
+      "Our technical support team is available around the clock to assist you if you encounter any technical issues during your studies or registration.",
+      "Details have been enhanced to provide more comprehensive information about the academy's study programs and services."
+    ]
+  },
+  "login_page": {
+    "logo_alt": "Japanese Language Academy Logo",
+    "title": "Sign In",
+    "email_label": "Email Address:",
+    "email_placeholder": "example@mail.com",
+    "password_label": "Password:",
+    "password_placeholder": "••••••••",
+    "show_password": "Show password",
+    "hide_password": "Hide password",
+    "remember_me": "Save email and password",
+    "submit_button": "Sign In",
+    "submitting": "Signing in...",
+    "forgot_password": "Forgot your password?",
+    "or": "OR",
+    "create_account": "Create New Account",
+    "success_toast": "Signed in successfully",
+    "errors": {
+      "required": "Please enter your email and password",
+      "invalid_credentials": "Invalid email or password"
+    }
+  },
+  "home2": {
+    "academy_name": "the Arab Academy",
+    "about": {
+      "title": "The Arab Academy",
+      "image_alt": "About the Arab Academy",
+      "p1": "Welcome to",
+      "p2": ", the leading educational platform for teaching Arabic to non-native speakers. At",
+      "p3": "we offer an interactive and unique learning experience through a variety of lessons and activities supported by the latest educational technologies and advanced teaching methods. What sets us apart is our multicultural teaching team of native Arabic and Japanese speakers, providing an enjoyable and smooth learning journey that combines linguistic precision with cultural communication."
+    },
+    "vision": {
+      "title": "Our Vision:",
+      "image_alt": "Our Vision",
+      "p1": "Established to be a bridge connecting the Arab world and the globe through language and culture,",
+      "p2": "believes that learning a language is not just about grammar and vocabulary, but a window into understanding different cultures and civilizations. We aim to deliver comprehensive education that blends language mastery with cultural communication, empowering students to use Arabic confidently and professionally in everyday and career settings."
+    },
+    "mission": {
+      "title": "Our Mission:",
+      "image_alt": "Our Mission",
+      "p1": "The mission of",
+      "p2": "is to provide high-quality language education that enables learners to acquire Arabic effectively with a deep understanding of Arab culture. We strive to be the primary destination for anyone seeking to learn Arabic worldwide, combining interactive engagement with well-structured academic and linguistic foundations."
+    },
+    "what_we_do": {
+      "title": "What Do We Offer at the Arab Academy?",
+      "image_alt": "What we offer",
+      "items": [
+        {
+          "title": "1. Comprehensive Courses:",
+          "desc": "We offer diverse courses suited for all levels, from beginners to advanced learners, built on modern methodologies combining self-paced learning and live interaction."
+        },
+        {
+          "title": "2. Interactive Online Teaching:",
+          "desc": "We use the latest educational platforms to deliver interactive online lessons, allowing students to join virtual classes from anywhere and engage with native teachers."
+        },
+        {
+          "title": "3. Integrated Cultural Learning Program:",
+          "desc": "Alongside teaching Arabic, we provide materials and activities that help learners understand Arab culture, customs, and traditions."
+        },
+        {
+          "title": "4. Innovative Teaching Methods:",
+          "desc": "We rely on advanced technology such as adaptive learning, educational games, and interactive apps to make learning more engaging."
+        },
+        {
+          "title": "5. Private and Group Lessons:",
+          "desc": "We offer flexible lesson formats—whether you prefer learning in a group or need one-on-one private lessons tailored to your goals."
+        }
+      ]
+    },
+    "why_choose": {
+      "title": "Why Choose the Arab Academy?",
+      "image_alt": "Why choose us",
+      "items": [
+        {
+          "title": "1. Specialized Teaching Team:",
+          "desc": "Our team includes native Arabic teachers as well as experienced educators specialized in teaching Arabic to non-native speakers."
+        },
+        {
+          "title": "2. Flexible Learning:",
+          "desc": "We understand students have different schedules, so we offer flexible class times whether you prefer learning in the morning or evening."
+        },
+        {
+          "title": "3. Comprehensive Learning Resources:",
+          "desc": "In addition to live lessons, students receive a wide range of resources including e-books, audio files, and educational videos."
+        },
+        {
+          "title": "4. Supportive Learning Environment:",
+          "desc": "We foster a motivating environment that encourages participation and questions, giving individual attention to every learner."
+        },
+        {
+          "title": "5. Network of Learners and Experts:",
+          "desc": "Students can connect with fellow learners worldwide as well as experts and teachers, building a supportive educational community."
+        }
       ]
     }
   }

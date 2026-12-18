@@ -59,12 +59,12 @@ export default function Levels() {
         : "text-2xl md:text-4xl";
 
   const bodyTextClass = isCompactLang
-    ? "text-lg md:text-lg leading-relaxed text-neutral-700"
+    ? "text-lg md:text-2xl leading-relaxed text-neutral-700"
     : isJapanese
-      ? "text-base md:text-lg leading-[1.9] font-bold text-neutral-950"
+      ? "text-lg md:text-2xl leading-[1.9] font-bold text-neutral-950"
       : isArabic
-        ? "text-lg md:text-xl leading-[1.9] text-neutral-700"
-        : "text-base md:text-lg leading-relaxed text-neutral-700";
+        ? "text-lg md:text-2xl leading-[1.9] text-neutral-700"
+        : "text-lg md:text-2xl leading-relaxed text-neutral-700";
 
   return (
     <section
@@ -147,7 +147,7 @@ export default function Levels() {
                     {subLevels.map((sub, idx) => (
                       <li
                         key={idx}
-                        className="text-base md:text-lg font-medium text-neutral-800 flex items-center gap-2"
+                        className="text-lg md:text-xl font-medium text-neutral-800 flex items-center gap-2"
                       >
                         <span className="w-2 h-2 rounded-full bg-[var(--yellow-color)] shrink-0" />
                         <span>{String(sub)}</span>

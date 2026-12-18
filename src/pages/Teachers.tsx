@@ -1,3 +1,4 @@
+import { useState } from "react";
 import Teacher_1 from "/imgs/Teacher/OIP.webp";
 import Teacher_2 from "/imgs/Teacher/photo_2024-10-30_14-24-02.webp";
 import Teacher_3 from "/imgs/Teacher/photo_2024-11-03_14-14-22.webp";
@@ -7,12 +8,13 @@ import { motion, type Variants } from "framer-motion";
 import { useTranslation } from "react-i18next";
 
 const COMPACT_LANGS = ["es", "fr", "de"];
+const DEFAULT_LEAD_MAX_CHARS = 220;
 
 const TEACHERS_MEDIA = [
-  { id: 1, key: "t1", image: Teacher_1, leadMaxWords: 190 },
-  { id: 2, key: "t2", image: Teacher_2, leadMaxWords: 190 },
-  { id: 3, key: "t3", image: Teacher_3, leadMaxWords: 100 },
-  { id: 4, key: "t4", image: Teacher_1, leadMaxWords: 0 },
+  { id: 1, key: "t1", image: Teacher_1, leadMaxChars: DEFAULT_LEAD_MAX_CHARS },
+  { id: 2, key: "t2", image: Teacher_2, leadMaxChars: DEFAULT_LEAD_MAX_CHARS },
+  { id: 3, key: "t3", image: Teacher_3, leadMaxChars: DEFAULT_LEAD_MAX_CHARS },
+  { id: 4, key: "t4", image: Teacher_1, leadMaxChars: DEFAULT_LEAD_MAX_CHARS },
 ];
 
 const containerVariants: Variants = {
@@ -34,8 +36,18 @@ const itemVariants: Variants = {
   },
 };
 
+function truncateText(text: string, maxChars: number): { text: string; truncated: boolean } {
+  const clean = text.trim();
+  if (!maxChars || clean.length <= maxChars) {
+    return { text: clean, truncated: false };
+  }
+  return { text: `${clean.slice(0, maxChars).trimEnd()}...`, truncated: true };
+}
+
 export default function Teachers() {
   const { t, i18n } = useTranslation();
+  const [expandedTeachers, setExpandedTeachers] = useState<Record<number, boolean>>({});
+
   const activeLang = (i18n.resolvedLanguage || i18n.language || "ar").toLowerCase();
 
   const isCompactLang = COMPACT_LANGS.some((code) => activeLang.startsWith(code));
@@ -51,12 +63,27 @@ export default function Teachers() {
         : "text-2xl md:text-4xl";
 
   const bodyTextClass = isCompactLang
-    ? "text-lg md:text-lg leading-relaxed text-neutral-700"
+    ? "text-lg md:text-2xl leading-relaxed text-neutral-700"
     : isJapanese
-      ? "text-base md:text-lg leading-[1.9] font-bold text-neutral-950"
+      ? "text-lg md:text-2xl leading-[1.9] font-bold text-neutral-950"
       : isArabic
-        ? "text-lg md:text-xl leading-[1.9] text-neutral-700"
-        : "text-base md:text-lg leading-relaxed text-neutral-700";
+        ? "text-lg md:text-2xl leading-[1.9] text-neutral-700"
+        : "text-lg md:text-2xl leading-relaxed text-neutral-700";
+
+  const moreLabel = t("read_more.more", {
+    defaultValue: isJapanese ? "続きを読む" : isArabic ? "قراءة المزيد" : "Read more",
+  });
+
+  const lessLabel = t("read_more.less", {
+    defaultValue: isJapanese ? "閉じる" : isArabic ? "قراءة أقل" : "Read less",
+  });
+
+  const toggleTeacher = (id: number) => {
+    setExpandedTeachers((prev) => ({
+      ...prev,
+      [id]: !prev[id],
+    }));
+  };
 
   return (
     <section
@@ -81,7 +108,7 @@ export default function Teachers() {
           </div>
 
           <div className={`${bodyTextClass} text-justify`}>
-            <ReadMore maxWords={190}>{t("teachers_section.intro")}</ReadMore>
+            <ReadMore maxChars={320}>{t("teachers_section.intro")}</ReadMore>
           </div>
         </motion.div>
 
@@ -113,11 +140,18 @@ export default function Teachers() {
           >
             {TEACHERS_MEDIA.map((teacher) => {
               const name = t(`teachers_section.members.${teacher.key}.name`);
-              const lead = t(`teachers_section.members.${teacher.key}.lead`);
+              const lead = String(t(`teachers_section.members.${teacher.key}.lead`) || "");
               const rawDetails = t(`teachers_section.members.${teacher.key}.details`, {
                 returnObjects: true,
               });
               const details = Array.isArray(rawDetails) ? rawDetails : [];
+
+              const isExpanded = !!expandedTeachers[teacher.id];
+              const { text: shortLead, truncated: leadTruncated } = truncateText(
+                lead,
+                teacher.leadMaxChars
+              );
+              const hasToggleButton = leadTruncated || details.length > 0;
 
               return (
                 <motion.li
@@ -138,11 +172,7 @@ export default function Teachers() {
 
                   <div className="flex flex-col-reverse md:flex-row justify-between items-center md:items-start gap-6">
                     <div className={`flex-1 ${bodyTextClass} text-justify whitespace-pre-line`}>
-                      {teacher.leadMaxWords > 0 ? (
-                        <ReadMore maxWords={teacher.leadMaxWords}>{lead}</ReadMore>
-                      ) : (
-                        <p>{lead}</p>
-                      )}
+                      <p>{isExpanded ? lead : shortLead}</p>
                     </div>
 
                     <motion.img
@@ -153,13 +183,27 @@ export default function Teachers() {
                     />
                   </div>
 
-                  {details.length > 0 && (
+                  {isExpanded && details.length > 0 && (
                     <div
                       className={`mt-5 space-y-3.5 ${bodyTextClass} text-justify border-s-2 border-[var(--main-color)] ps-4 sm:ps-5`}
                     >
                       {details.map((paragraph, idx) => (
-                        <p key={idx}>{String(paragraph)}</p>
+                        <p key={idx} className="whitespace-pre-line">
+                          {String(paragraph)}
+                        </p>
                       ))}
+                    </div>
+                  )}
+
+                  {hasToggleButton && (
+                    <div className="mt-5">
+                      <button
+                        type="button"
+                        onClick={() => toggleTeacher(teacher.id)}
+                        className="inline-flex items-center font-bold text-[var(--main-color)] underline underline-offset-4 decoration-[var(--main-color)]/50 hover:decoration-[var(--main-color)] hover:opacity-85 transition-all duration-200 cursor-pointer focus:outline-none"
+                      >
+                        {isExpanded ? lessLabel : moreLabel}
+                      </button>
                     </div>
                   )}
                 </motion.li>
